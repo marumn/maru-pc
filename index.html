@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d12">
+<meta name="description" content="MARU PC — custom-built gaming PCs, made with care in Japan.">
+<title>MARU PC — Built for your next level</title>
+<link rel="icon" type="image/svg+xml" href="assets/maru-mark.svg">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<div class="topbar" data-en="CUSTOM-BUILT PCs · MADE WITH CARE IN JAPAN" data-ja="カスタムPC · 日本で丁寧に組み立て">CUSTOM-BUILT PCs · MADE WITH CARE IN JAPAN</div>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="MARU PC home">
+      <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4.5 27 10.7v10.6L16 27.5 5 21.3V10.7L16 4.5Z" stroke="white" stroke-width="2.1"/><path d="M10.5 18.5v-5l5.5 3.2 5.5-3.2v5" stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="11" r="1.5" fill="white"/></svg></span>
+      MARU <span>PC</span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#home" data-en="Home" data-ja="ホーム">Home</a><a href="#products" data-en="Shop PCs" data-ja="PC一覧">Shop PCs</a><a href="#custom" data-en="Custom order" data-ja="カスタム注文">Custom order</a><a href="#about" data-en="About" data-ja="私たちについて">About</a><a href="#contact" data-en="Contact" data-ja="お問い合わせ">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang" id="langBtn" aria-label="Switch language">日本語</button>
+      <button class="cart-btn" id="openCart"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3h2l2.2 12.2a2 2 0 0 0 2 1.7h8.9a2 2 0 0 0 2-1.6L22 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="19" cy="21" r="1"/></svg><span class="cart-count" id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow" data-en="YOUR NEXT LEVEL STARTS HERE" data-ja="次のレベルは、ここから始まる">YOUR NEXT LEVEL STARTS HERE</div>
+   <h1 data-en-html="A PC built for <em>your world.</em>" data-ja-html="あなたの世界に、<em>最高の一台を。</em>">A PC built for <em>your world.</em></h1>
+   <p class="hero-copy" data-en="Thoughtfully selected parts. Clean builds. Personal service. Discover ready-to-go PCs or tell us what you want to create." data-ja="パーツ選びから組み立てまで、丁寧に。完成済みPCを選ぶことも、理想の構成を相談することもできます。">Thoughtfully selected parts. Clean builds. Personal service. Discover ready-to-go PCs or tell us what you want to create.</p>
+   <div class="hero-buttons"><a class="btn btn-primary" href="#products" data-en="EXPLORE PCs →" data-ja="PCを見る →">EXPLORE PCs →</a><a class="btn btn-secondary" href="#custom" data-en="REQUEST A BUILD" data-ja="カスタムPCを相談">REQUEST A BUILD</a></div>
+   <div class="hero-meta"><div><strong>01</strong><span data-en="Built with care" data-ja="丁寧な組み立て">Built with care</span></div><div><strong>JP / EN</strong><span data-en="Bilingual support" data-ja="日本語・英語対応">Bilingual support</span></div><div><strong>Japan</strong><span data-en="Local service" data-ja="日本国内対応">Local service</span></div></div>
+  </div>
+  <div class="hero-art" aria-label="Illustration of a custom gaming PC">
+   <div class="glow"></div><div class="pc-visual"><div class="pc-case"><div class="pc-glass"><div class="fans"><div class="fan"></div><div class="fan"></div><div class="fan"></div></div><div class="gpu"></div></div><div class="pc-side"><div class="side-light"></div></div></div></div>
+   <div class="float-tag tag-one"><strong>BUILT TO ORDER</strong><span data-en="Made around your needs" data-ja="ご希望に合わせて製作">Made around your needs</span></div>
+   <div class="float-tag tag-two"><strong>MARU PC / JAPAN</strong><span data-en="Custom desktop computers" data-ja="カスタムデスクトップPC">Custom desktop computers</span></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="products">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker" data-en="THE MARU SELECTION" data-ja="MARUのおすすめ">THE MARU SELECTION</div><h2 data-en="Featured builds" data-ja="おすすめのPC">Featured builds</h2></div><p class="section-sub" data-en="A sample catalogue to show how your PCs will appear. Replace these demo builds with your real inventory before publishing." data-ja="掲載イメージ用のサンプル商品です。公開前に実際の在庫・価格・仕様へ変更してください。">A sample catalogue to show how your PCs will appear. Replace these demo builds with your real inventory before publishing.</p></div>
+  <div class="products" id="productGrid"></div>
+ </div>
+</section>
+<section class="section" id="custom">
+ <div class="wrap">
+  <div class="custom-panel"><div><div class="kicker" data-en="MADE FOR YOU" data-ja="あなたのための一台">MADE FOR YOU</div><h2 data-en="Your build. Your rules." data-ja="理想の構成を、一緒に。">Your build. Your rules.</h2><p data-en="Have a budget, game, or creative workload in mind? Tell us what you need. We'll review your request and help plan a PC build that fits." data-ja="予算、遊びたいゲーム、動画編集などの用途を教えてください。ご希望に合わせたPC構成をご提案します。">Have a budget, game, or creative workload in mind? Tell us what you need. We'll review your request and help plan a PC build that fits.</p><div style="margin-top:22px"><a class="btn btn-primary" href="#contact" data-en="START A CUSTOM REQUEST →" data-ja="カスタム相談を始める →">START A CUSTOM REQUEST →</a></div></div><div class="custom-icon"><svg viewBox="0 0 64 64" fill="none" stroke-width="2"><rect x="10" y="9" width="44" height="34" rx="5" stroke="currentColor"/><path d="M23 54h18M32 43v11M19 20h26M19 28h15" stroke="currentColor" stroke-linecap="round"/><circle cx="44" cy="35" r="4" stroke="currentColor"/></svg></div></div>
+ </div>
+</section>
+<section class="section">
+ <div class="wrap">
+  <div class="section-head"><div><div class="kicker" data-en="THE MARU STANDARD" data-ja="MARUのこだわり">THE MARU STANDARD</div><h2 data-en="A better way to buy a PC." data-ja="安心して選べるPCを。">A better way to buy a PC.</h2></div></div>
+  <div class="features">
+   <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 3 8 4v5c0 5-3.4 8-8 9-4.6-1-8-4-8-9V7l8-4Z"/><path d="m8.5 12 2.3 2.3 4.8-5"/></svg></div><h3 data-en="Careful component selection" data-ja="パーツを丁寧に選定">Careful component selection</h3><p data-en="Clear specifications and honest product descriptions, so you know what you're buying." data-ja="仕様をわかりやすく表示し、購入前に内容を確認できます。">Clear specifications and honest product descriptions, so you know what you're buying.</p></article>
+   <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.5"/><path d="M4 4v4.5h4.5M12 7v5l3 2"/></svg></div><h3 data-en="Personal communication" data-ja="一人ひとりに合わせた対応">Personal communication</h3><p data-en="Ask questions before ordering. We'll make the process clear and straightforward." data-ja="注文前の質問や相談にも、わかりやすく対応します。">Ask questions before ordering. We'll make the process clear and straightforward.</p></article>
+   <article class="feature"><div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18l-2 12H5L3 7Z"/><path d="M8 7a4 4 0 0 1 8 0M8 12h8"/></svg></div><h3 data-en="Made-to-order options" data-ja="オーダーメイドにも対応">Made-to-order options</h3><p data-en="Choose a ready-made PC or request a configuration tailored to your needs." data-ja="完成品の購入も、ご希望に合わせた構成の相談も可能です。">Choose a ready-made PC or request a configuration tailored to your needs.</p></article>
+  </div>
+ </div>
+</section>
+<section class="section" id="about">
+ <div class="wrap about-grid">
+  <div><div class="kicker" data-en="WHO WE ARE" data-ja="MARU PCについて">WHO WE ARE</div><h2 style="font-size:clamp(30px,4vw,43px);letter-spacing:-.04em;margin:10px 0" data-en="Small shop. Big attention to detail." data-ja="小さなお店だからこそ、細部まで丁寧に。">Small shop. Big attention to detail.</h2><div class="about-copy"><p data-en="MARU PC is an independent custom PC shop concept based in Japan. Our focus is simple: thoughtfully built desktop PCs, straightforward information, and friendly support for every customer." data-ja="MARU PCは、日本国内向けのカスタムPCショップです。丁寧に組み立てたデスクトップPC、わかりやすい商品情報、親切なサポートを大切にします。">MARU PC is an independent custom PC shop concept based in Japan. Our focus is simple: thoughtfully built desktop PCs, straightforward information, and friendly support for every customer.</p><p data-en="Whether you know exactly which parts you want or you're choosing your first gaming PC, we're here to help you find the right setup." data-ja="必要なパーツが決まっている方も、初めてゲーミングPCを購入する方も、お気軽にご相談ください。">Whether you know exactly which parts you want or you're choosing your first gaming PC, we're here to help you find the right setup.</p></div></div>
+  <div class="about-card"><div class="big">MARU<span>.</span></div><div style="color:#ff9aa3;font-size:11px;letter-spacing:.18em;font-weight:800">CUSTOM PC / JAPAN</div><p style="color:#aab5c5;font-size:13px;margin-top:22px" data-en="Built with purpose. Ready for what matters to you." data-ja="こだわりを形に。あなたの毎日に合う一台を。">Built with purpose. Ready for what matters to you.</p></div>
+ </div>
+</section>
+<section class="section contact" id="contact">
+ <div class="wrap contact-grid">
+  <div><div class="kicker" data-en="LET'S TALK" data-ja="お問い合わせ">LET'S TALK</div><h2 style="font-size:38px;letter-spacing:-.04em;margin:9px 0 14px" data-en="Tell us what you need." data-ja="ご希望をお聞かせください。">Tell us what you need.</h2><p style="color:var(--muted);font-size:13px" data-en="Ask about a listed PC or request a custom build. This demo form opens an email draft on your device; connect a proper business email or form service before launch." data-ja="掲載PCについての質問やカスタム構成の相談はこちら。現在はメール作成画面を開くデモです。公開前に正式な連絡先を設定してください。">Ask about a listed PC or request a custom build. This demo form opens an email draft on your device; connect a proper business email or form service before launch.</p></div>
+  <form class="contact-form" id="contactForm">
+   <div class="field"><label for="name" data-en="Name" data-ja="お名前">Name</label><input id="name" required placeholder="Your name"></div>
+   <div class="field"><label for="email" data-en="Email" data-ja="メールアドレス">Email</label><input id="email" type="email" required placeholder="you@example.com"></div>
+   <div class="field"><label for="type" data-en="Inquiry type" data-ja="お問い合わせ内容">Inquiry type</label><select id="type"><option>Ready-made PC</option><option>Custom PC build</option><option>General question</option></select></div>
+   <div class="field"><label for="budget" data-en="Approx. budget (optional)" data-ja="ご予算（任意）">Approx. budget (optional)</label><select id="budget"><option>Not decided</option><option>Under ¥100,000</option><option>¥100,000–¥150,000</option><option>¥150,000–¥200,000</option><option>¥200,000–¥300,000</option><option>¥300,000+</option></select></div>
+   <div class="field full"><label for="message" data-en="Message" data-ja="お問い合わせ内容の詳細">Message</label><textarea id="message" required placeholder="Tell us about the PC you're looking for..."></textarea></div>
+   <div class="field full"><button class="btn btn-primary" type="submit" data-en="PREPARE INQUIRY →" data-ja="問い合わせメールを作成 →">PREPARE INQUIRY →</button></div>
+   <p class="form-note" data-en="Demo only: no information is stored or sent by this website." data-ja="デモ機能です。このサイト上で情報の保存・送信は行いません。">Demo only: no information is stored or sent by this website.</p>
+  </form>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-row"><div><strong>MARU PC</strong> · Custom PCs, built with care.</div><div>© <span id="year"></span> MARU PC. <span data-en="Demo storefront — not yet accepting orders." data-ja="デモサイト — 現在、注文は受け付けていません。">Demo storefront — not yet accepting orders.</span></div></div></footer>
+<div class="overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-label="Shopping cart"><aside class="drawer"><div class="drawer-head"><h2 style="margin:0" data-en="Your cart" data-ja="カート">Your cart</h2><button class="close" id="closeCart" aria-label="Close cart">✕</button></div><div id="cartItems"></div><div class="cart-total"><span data-en="Subtotal" data-ja="小計">Subtotal</span><span id="cartTotal">¥0</span></div><button class="btn btn-primary" style="width:100%" id="checkoutBtn" data-en="REQUEST ORDER" data-ja="注文について問い合わせる">REQUEST ORDER</button><p class="form-note" style="margin-top:12px" data-en="Demo cart only. Checkout and payment are not connected." data-ja="デモ用カートです。決済・注文システムは未接続です。">Demo cart only. Checkout and payment are not connected.</p></aside></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
